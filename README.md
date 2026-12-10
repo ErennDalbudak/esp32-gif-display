@@ -1,10 +1,10 @@
-# Miray'ın charm'ı
+# Akıllı Ekran
 
 ESP32-C6 ve 240×240 GC9A01 yuvarlak IPS ekran için Wi-Fi erişim noktası ve Captive Portal üzerinden kullanılabilen GIF oynatıcı firmware'i.
 
 ## Proje özeti
 
-- Cihaz, parola gerektirmeyen **Miray'ın charm'ı** Wi-Fi erişim noktasını açar. Telefon veya bilgisayarla bu ağa bağlanıp `http://192.168.4.1` adresindeki Captive Portal arayüzünü kullanın.
+- Cihaz parola gerektirmeyen açık bir Wi-Fi erişim noktası oluşturur. Telefon veya bilgisayarla cihazın yayımladığı ağa bağlanıp `http://192.168.4.1` adresindeki Captive Portal arayüzünü kullanın.
 - Ekran, 240×240 GC9A01 modülünde GIF oynatır veya LittleFS üzerinde saklanan **bekleme ekranı/yüz modunu** gösterir.
 - Arayüz tek seferde bir GIF, fotoğraf veya video seçip yükler. Fotoğraf ve video tarayıcıda 240×240 GIF'e dönüştürülür; videodan en fazla 5 saniyelik bölüm seçilebilir. Yeni yükleme önceki medya dosyalarını temizler ve son GIF'i etkinleştirir.
 - Fotoğraf/video dönüştürme ve animasyonlu GIF'i yeniden kodlama tarayıcıda yapılır. Animasyonlu GIF dönüştürmek için WebCodecs `ImageDecoder` API'sini destekleyen güncel Chrome veya Edge gerekir.
@@ -87,7 +87,7 @@ Kök dizindeki `partitions.csv` ile Arduino IDE kopyası aynı bölüm düzenini
 ## Çalıştırma ve kullanım
 
 1. Firmware yüklendikten sonra ESP32-C6'yı yeniden başlatın.
-2. Telefon veya bilgisayardan **Miray'ın charm'ı** ağına bağlanın. Ağ açıktır; parola istemez.
+2. Telefon veya bilgisayardan cihazın yayımladığı Wi-Fi ağına bağlanın. Ağ açıktır; parola istemez.
 3. Captive Portal açılmazsa tarayıcıda `http://192.168.4.1` adresine gidin.
 4. GIF yüklemek için GIF, JPG/JPEG, PNG, WebP, MP4, WebM veya MOV dosyası seçin. Önizlemede kırpma konumunu ve yakınlaştırmayı ayarlayın; videoda 5 saniyelik bölümün başlangıcını seçin. **Seçilenleri yükle** düğmesi dönüştürme ve yüklemeyi başlatır. Tek dosya kuralı nedeniyle önceki medya silinir.
 5. Yüklü GIF bölümünden etkin dosyayı oynatabilir veya silebilirsiniz. GIF oynatma modunu seçip **Modu kaydet** ile bekleme yüzü ve GIF modu arasında geçiş yapın.
