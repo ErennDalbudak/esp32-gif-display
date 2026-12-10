@@ -1,0 +1,33 @@
+# PlatformIO and generated build output
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+dist/
+out/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local media prepared for LittleFS uploads
+/data/*
+!/data/.gitkeep
+
+# Temporary files and logs
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Local credentials and private configuration
+.env
+.env.*
+!.env.example
+secrets.*
+credentials.*
+*.pem
+*.key
